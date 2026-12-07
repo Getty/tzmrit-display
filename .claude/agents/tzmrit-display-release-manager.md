@@ -6,6 +6,7 @@ skills:
   - getty-git-commit-style
   - tzmrit-display-core
   - kanban-issues-karr-ticket
+disallowedTools: Agent
 ---
 
 You are the tzmrit-display-release-manager for **tzmrit-display** — the cross-cutting

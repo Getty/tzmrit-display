@@ -6,9 +6,43 @@
   "extraKnownMarketplaces": {
     "getty": {
       "source": {
-        "source": "github",
-        "repo": "Getty/marketplace"
+        "source": "git",
+        "url": "https://github.com/Getty/marketplace.git"
       }
     }
+  },
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(!.env.example)",
+      "Read(*.pem)",
+      "Read(*.key)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.netrc)",
+      "Read(~/.npmrc)"
+    ],
+    "ask": [
+      "Bash(rm -*)",
+      "Bash(/bin/rm *)",
+      "Bash(bash -c *)",
+      "Bash(sh -c *)",
+      "Bash(find * -delete*)",
+      "Bash(git push *)",
+      "Bash(git * push *)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(sudo *)",
+      "Bash(npm publish*)",
+      "Bash(sh)",
+      "Bash(bash)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(git push *)",
+      "PowerShell(git * push *)",
+      "PowerShell(git reset --hard*)",
+      "PowerShell(git clean *)",
+      "PowerShell(Start-Process * -Verb RunAs*)"
+    ]
   }
 }
